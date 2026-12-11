@@ -33,6 +33,17 @@ EOF
 
 ```
 
+```
+cat <<'EOF' >> ~/.bashrc
+
+# Disable virtual environment name in prompt
+export VIRTUAL_ENV_DISABLE_PROMPT=1
+
+# Show only current directory path
+PS1='\w\$ '
+EOF
+```
+
 
 ```
 python -m pip install --upgrade pip
