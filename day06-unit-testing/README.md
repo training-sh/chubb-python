@@ -1,1 +1,1 @@
-unit tests
+jupyter nbconvert --to slides D12_UnitTesting/D120_UnitTestingFundamentals.ipynb --post serve
