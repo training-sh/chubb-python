@@ -1,0 +1,5 @@
+- pandas index
+- threading basic
+- multi-processing basic
+- Pandas and data exploration
+- 
