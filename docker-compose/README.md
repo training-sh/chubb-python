@@ -45,8 +45,10 @@ wget -O compose.yaml https://raw.githubusercontent.com/training-sh/chubb-python/
 
 ## Start the containers
 
+now mysql and mongodb runs in terminal, you can use -d to run as background process once all python testing done.
+
 ```bash
-docker compose up -d
+docker compose up 
 docker compose ps
 ```
 
