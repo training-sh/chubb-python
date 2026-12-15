@@ -21,6 +21,28 @@ sudo systemctl disable mongod
 
 If your MongoDB package uses `mongodb.service`, substitute `mongodb` for `mongod` in the systemctl commands.
 
+## Get started
+
+```bash
+cd ~/training
+
+mkdir -p docker-compose
+
+cd docker-compose
+```
+
+the password, port configuration, it must be .env, must not be uploaded into github in your project
+
+```
+wget -O .env https://raw.githubusercontent.com/training-sh/chubb-python/main/docker-compose/dot.env
+```
+
+bring up mongo db and mysql from docker compose..
+
+```
+wget -O compose.yaml https://raw.githubusercontent.com/training-sh/chubb-python/main/docker-compose/compose.yaml
+```
+
 ## Start the containers
 
 ```bash
