@@ -1,0 +1,5 @@
+- ETL
+- MySQL
+- CTE
+- Analytical MySQL
+- Docker based MySQL
