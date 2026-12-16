@@ -11,3 +11,6 @@ Expected outcome: Successfully create a database, define a table schema, import 
 
 Time limit: 10 minutes.
 ```
+
+use docker exec commands to login into mysql
+
