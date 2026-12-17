@@ -1,5 +1,11 @@
 # Day 10 · Build a customer API
 
+for sawager
+
+http://127.0.0.1:5000/openapi/swagger
+
+
+
 On Linux, use Python 3.12, Docker Engine with the Compose plugin, and VS Code. Open `Day10-Flask` as your workspace and start in its Bash terminal.
 
 ## Standalone routing lessons (02 and 03)
