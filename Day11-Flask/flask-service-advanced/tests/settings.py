@@ -1,0 +1,1 @@
+CONFIG = dict(JWT_SECRET="a" * 64, ADMIN_API_KEY="b" * 64, READER_API_KEY="c" * 64)
