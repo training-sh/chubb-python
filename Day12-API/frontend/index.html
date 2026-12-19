@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Flask CORS lab</title>
+<link rel="icon" href="data:,">
+<style>
+  body { background:#eff4fa; color:#152e47; font: 17px/1.5 system-ui; margin: 8vh auto; max-width: 580px; padding: 18px }
+  main { background:white; padding: 7%; border-radius: 18px; box-shadow:0 10px 30px #142e4710 }
+  small { color:#226460; font-weight:700; letter-spacing:.08em }
+  h1 { margin: .3em 0 }
+  input, button { padding:.65em; font:inherit; border:1px solid #9cacbd; border-radius:8px; margin:.4em 0 }
+  input { width: min(90%, 240px) }
+  button { background:#155d59; color:white; cursor:pointer }
+  output { display:block; padding:1em; background:#eef3fa; border-radius:8px; margin-top:1em }
+  .success { background:#dff7ed; color:#104f3f }
+  .error { background:#fff0eb; color:#8b3214 }
+  code { overflow-wrap:anywhere }
+</style>
+<main>
+  <small>FRONTEND :8000 &rarr; FLASK :5000</small>
+  <h1>Can the page read the reply?</h1>
+  <p>Send a greeting request. Change the CORS setting in Flask and repeat with the same name.</p>
+  <form>
+    <label for="name">Name</label><br>
+    <input id="name" value="Asha" required>
+    <button>Send request</button>
+  </form>
+  <code id="query"></code>
+  <output role="status">Waiting for a request.</output>
+</main>
+<script>
+  const form = document.querySelector("form");
+  const result = document.querySelector("output");
+
+  form.onsubmit = async (event) => {
+    event.preventDefault();
+    const url = new URL("http://127.0.0.1:5000/api/greet");
+    url.searchParams.set("name", document.querySelector("#name").value);
+    document.querySelector("#query").textContent = "GET " + url;
+    result.className = "";
+    result.textContent = "Sending...";
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error("HTTP " + response.status);
+      const data = await response.json();
+      result.className = "success";
+      result.textContent = "HTTP " + response.status + " | " + data.message;
+    } catch (error) {
+      result.className = "error";
+      result.textContent = "Could not read the greeting. Check the browser console for CORS errors and verify Flask is running.";
+      console.error(error);
+    }
+  };
+</script>
+</html>
