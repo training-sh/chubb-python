@@ -1,0 +1,10 @@
+USE customer_lab;
+CREATE TABLE customers (
+    id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(80) NOT NULL,
+    age INT NOT NULL,
+    pan VARCHAR(10) NOT NULL UNIQUE,
+    aadhaar VARCHAR(12) NOT NULL UNIQUE
+) ENGINE=InnoDB;
+REVOKE ALL PRIVILEGES, GRANT OPTION FROM 'customer_api'@'%';
+GRANT SELECT, INSERT, UPDATE, DELETE ON customer_lab.customers TO 'customer_api'@'%';
