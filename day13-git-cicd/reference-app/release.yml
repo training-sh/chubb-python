@@ -1,0 +1,70 @@
+name: Release Docker archive and Python wheel
+
+# Install this file beside ci.yml in the application repository.
+# Only a successful push build on main can produce a release.
+on:
+  workflow_run:
+    workflows: ["Flask Docker CI"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.head_repository.full_name == github.repository
+    runs-on: ubuntu-latest
+    env:
+      COMMIT: ${{ github.event.workflow_run.head_sha }}
+      TAG: ci-${{ github.event.workflow_run.id }}
+      IMAGE: flask-ci-demo:ci-${{ github.event.workflow_run.id }}
+    steps:
+      - name: Check out the exact commit tested by CI
+        uses: actions/checkout@v6
+        with:
+          ref: ${{ env.COMMIT }}
+          persist-credentials: false
+
+      # The CI runner was discarded. Rebuild and test the image we will save.
+      - name: Build and test the release image
+        run: |
+          docker build -t "$IMAGE" .
+          docker run --rm "$IMAGE" python -m pytest -v
+
+      - name: Build the wheel inside Docker
+        run: |
+          mkdir dist
+          docker run --rm -v "$PWD/dist:/out" "$IMAGE" python -m build --wheel --outdir /out
+
+      - name: Test the installed wheel away from the source directory
+        run: |
+          docker run --rm -v "$PWD/dist:/wheels:ro" "$IMAGE" sh -ec '
+            cd /tmp
+            python -m venv clean
+            clean/bin/pip install /wheels/*.whl pytest
+            cp -r /service/tests .
+            clean/bin/python -m pytest -v
+          '
+
+      - name: Save and reload the image without using a registry
+        shell: bash
+        run: |
+          docker save "$IMAGE" | gzip > dist/flask-ci-demo-linux-amd64.tar.gz
+          docker image rm "$IMAGE"
+          docker load -i dist/flask-ci-demo-linux-amd64.tar.gz
+          docker run --rm "$IMAGE" python -m pytest -q
+          cd dist
+          sha256sum *.whl *.tar.gz > SHA256SUMS
+
+      # The CI run ID keeps builds separate even when setup.py is unchanged.
+      - name: Attach both packages and their checksums to one GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$TAG" dist/*.whl dist/*.tar.gz dist/SHA256SUMS \
+            --target "$COMMIT" --title "Flask build $TAG" \
+            --notes "Commit $COMMIT. Verify with sha256sum -c SHA256SUMS. Load with docker load -i flask-ci-demo-linux-amd64.tar.gz and run with docker run --rm -p 5000:5000 $IMAGE."
