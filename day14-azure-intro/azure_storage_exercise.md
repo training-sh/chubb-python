@@ -18,7 +18,7 @@ Create a storage account using the Azure Portal.
 
 | Setting | Requirement |
 |---|---|
-| Logical naming convention | `temp_username_lake` |
+| Logical naming convention | `tempusernamelake` |
 | Actual Azure storage account name | `tempusernamelake` (replace `username` with your own username) |
 | Resource group | Use the resource group assigned by your trainer |
 | Region | Use the region assigned by your trainer |
