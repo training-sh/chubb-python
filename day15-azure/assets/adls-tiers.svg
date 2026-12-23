@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 304" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>Storage cost and retrieval trade-offs</title>
+<rect x="0" y="0" width="960" height="304" rx="9" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">Storage cost and retrieval trade-offs</text>
+<rect x="22" y="64" width="220" height="140" rx="9" fill="#11579b"/>
+<text x="132" y="103" font-size="25" font-weight="700" fill="#fff">Hot</text>
+<text x="132" y="141" font-size="20" font-weight="500" fill="#fff">Online</text>
+<text x="132" y="179" font-size="18" font-weight="500" fill="#fff">Active queries</text>
+<rect x="254" y="64" width="220" height="140" rx="9" fill="#08746b"/>
+<text x="364" y="103" font-size="25" font-weight="700" fill="#fff">Cool</text>
+<text x="364" y="141" font-size="20" font-weight="500" fill="#fff">Online</text>
+<text x="364" y="179" font-size="18" font-weight="500" fill="#fff">Occasional reads</text>
+<rect x="486" y="64" width="220" height="140" rx="9" fill="#103456"/>
+<text x="596" y="103" font-size="25" font-weight="700" fill="#fff">Cold</text>
+<text x="596" y="141" font-size="20" font-weight="500" fill="#fff">Online</text>
+<text x="596" y="179" font-size="18" font-weight="500" fill="#fff">Rare reads</text>
+<rect x="718" y="64" width="220" height="140" rx="9" fill="#704620"/>
+<text x="828" y="103" font-size="25" font-weight="700" fill="#fff">Archive</text>
+<text x="828" y="141" font-size="20" font-weight="500" fill="#fff">Offline</text>
+<text x="828" y="179" font-size="18" font-weight="500" fill="#fff">Rehydrate first</text>
+<text x="480" y="245" font-size="22" font-weight="650" fill="#08746b">Lower capacity cost   →</text>
+<text x="480" y="280" font-size="22" font-weight="650" fill="#103456">Higher retrieval cost   →</text>
+</svg>

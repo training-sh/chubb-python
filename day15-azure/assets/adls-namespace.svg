@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 344" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>Two ways to represent the same files</title>
+<rect x="0" y="0" width="960" height="344" rx="9" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">Two ways to represent the same files</text>
+<rect x="18" y="60" width="454" height="263" rx="9" fill="#fff"/>
+<text x="245" y="97" font-size="23" font-weight="700" fill="#11579b">Flat namespace</text>
+<rect x="488" y="60" width="454" height="263" rx="9" fill="#fff"/>
+<text x="715" y="97" font-size="23" font-weight="700" fill="#08746b">Hierarchical namespace</text>
+<rect x="46" y="118" width="398" height="40" rx="9" fill="#dbeaf8"/>
+<text x="245" y="145" font-size="19" font-weight="500" fill="#103456">sales/east/a.parquet</text>
+<rect x="46" y="167" width="398" height="40" rx="9" fill="#dbeaf8"/>
+<text x="245" y="194" font-size="19" font-weight="500" fill="#103456">sales/east/b.parquet</text>
+<rect x="46" y="216" width="398" height="40" rx="9" fill="#dbeaf8"/>
+<text x="245" y="243" font-size="19" font-weight="500" fill="#103456">sales/west/c.parquet</text>
+<text x="245" y="298" font-size="18" font-weight="500" fill="#103456">Each full name is a separate key.</text>
+<path d="M715 151V162H611V180M715 162H819V180M611 215V231M819 215V231" stroke="#08746b" stroke-width="3" fill="none"/><rect x="618" y="115" width="194" height="36" rx="9" fill="#08746b"/>
+<text x="715" y="139" font-size="17" font-weight="500" fill="#fff">sales</text>
+<rect x="514" y="179" width="194" height="36" rx="9" fill="#08746b"/>
+<text x="611" y="203" font-size="17" font-weight="500" fill="#fff">east</text>
+<rect x="722" y="179" width="194" height="36" rx="9" fill="#08746b"/>
+<text x="819" y="203" font-size="17" font-weight="500" fill="#fff">west</text>
+<rect x="514" y="230" width="194" height="36" rx="9" fill="#caf1e6"/>
+<text x="611" y="254" font-size="17" font-weight="500" fill="#103456">a.parquet   b.parquet</text>
+<rect x="722" y="230" width="194" height="36" rx="9" fill="#caf1e6"/>
+<text x="819" y="254" font-size="17" font-weight="500" fill="#103456">c.parquet</text>
+<text x="715" y="298" font-size="18" font-weight="500" fill="#103456">Each directory has its own entry.</text>
+</svg>

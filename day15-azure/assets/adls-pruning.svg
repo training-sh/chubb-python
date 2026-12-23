@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 318" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>Which data does the query need?</title>
+<rect x="0" y="0" width="960" height="318" rx="9" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">Which data does the query need?</text>
+<rect x="22" y="66" width="220" height="166" rx="9" fill="#fff"/>
+<text x="132" y="98" font-size="20" font-weight="650" fill="#103456">region=North</text>
+<rect x="30" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="54" y="170" font-size="16" font-weight="600" fill="#52687e">id</text>
+<rect x="82" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="106" y="170" font-size="16" font-weight="600" fill="#52687e">store</text>
+<rect x="134" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="158" y="170" font-size="16" font-weight="600" fill="#52687e">net</text>
+<rect x="186" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="210" y="170" font-size="16" font-weight="600" fill="#52687e">tax</text>
+<rect x="254" y="66" width="220" height="166" rx="9" fill="#08746b"/>
+<text x="364" y="98" font-size="20" font-weight="650" fill="#fff">region=South</text>
+<rect x="262" y="115" width="48" height="99" rx="9" fill="#09605b"/>
+<text x="286" y="170" font-size="16" font-weight="600" fill="#fff">id</text>
+<rect x="314" y="115" width="48" height="99" rx="9" fill="#fff"/>
+<text x="338" y="170" font-size="16" font-weight="600" fill="#08746b">store</text>
+<rect x="366" y="115" width="48" height="99" rx="9" fill="#fff"/>
+<text x="390" y="170" font-size="16" font-weight="600" fill="#08746b">net</text>
+<rect x="418" y="115" width="48" height="99" rx="9" fill="#09605b"/>
+<text x="442" y="170" font-size="16" font-weight="600" fill="#fff">tax</text>
+<rect x="486" y="66" width="220" height="166" rx="9" fill="#fff"/>
+<text x="596" y="98" font-size="20" font-weight="650" fill="#103456">region=East</text>
+<rect x="494" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="518" y="170" font-size="16" font-weight="600" fill="#52687e">id</text>
+<rect x="546" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="570" y="170" font-size="16" font-weight="600" fill="#52687e">store</text>
+<rect x="598" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="622" y="170" font-size="16" font-weight="600" fill="#52687e">net</text>
+<rect x="650" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="674" y="170" font-size="16" font-weight="600" fill="#52687e">tax</text>
+<rect x="718" y="66" width="220" height="166" rx="9" fill="#fff"/>
+<text x="828" y="98" font-size="20" font-weight="650" fill="#103456">region=West</text>
+<rect x="726" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="750" y="170" font-size="16" font-weight="600" fill="#52687e">id</text>
+<rect x="778" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="802" y="170" font-size="16" font-weight="600" fill="#52687e">store</text>
+<rect x="830" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="854" y="170" font-size="16" font-weight="600" fill="#52687e">net</text>
+<rect x="882" y="115" width="48" height="99" rx="9" fill="#dbeaf8"/>
+<text x="906" y="170" font-size="16" font-weight="600" fill="#52687e">tax</text>
+<text x="480" y="269" font-size="21" font-weight="650" fill="#103456">Filter on South, then read store and net from its Parquet files.</text>
+<text x="480" y="298" font-size="18" font-weight="500" fill="#103456">The other regions and unused column data can be skipped.</text>
+</svg>

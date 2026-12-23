@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>A shared delivery history serves three teams</title>
+<rect x="0" y="0" width="960" height="390" rx="10" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">A shared delivery history serves three teams</text>
+<rect x="20" y="66" width="240" height="78" rx="10" fill="#11579b"/>
+<text x="140" y="98" font-size="20" font-weight="650" fill="#fff">Orders</text>
+<text x="140" y="125" font-size="17" font-weight="500" fill="#fff">Promise and parcel ID</text>
+<path d="M260 105 L349 178" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(349 178) rotate(39.35945056784318)" fill="#436582"/>
+<rect x="20" y="172" width="240" height="78" rx="10" fill="#11579b"/>
+<text x="140" y="204" font-size="20" font-weight="650" fill="#fff">Carrier scans</text>
+<text x="140" y="231" font-size="17" font-weight="500" fill="#fff">Movement events</text>
+<path d="M260 211 L349 210" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(349 210) rotate(-0.6437457141753808)" fill="#436582"/>
+<rect x="20" y="278" width="240" height="78" rx="10" fill="#11579b"/>
+<text x="140" y="310" font-size="20" font-weight="650" fill="#fff">Support</text>
+<text x="140" y="337" font-size="17" font-weight="500" fill="#fff">Claim records</text>
+<path d="M260 317 L349 242" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(349 242) rotate(-40.12072621699327)" fill="#436582"/>
+<rect x="350" y="110" width="260" height="200" rx="10" fill="#08746b"/>
+<text x="480" y="151" font-size="24" font-weight="700" fill="#fff">Data lake</text>
+<text x="480" y="192" font-size="19" font-weight="500" fill="#fff">Original evidence</text>
+<text x="480" y="230" font-size="19" font-weight="500" fill="#fff">Validated records</text>
+<text x="480" y="268" font-size="19" font-weight="500" fill="#fff">Published metrics</text>
+<path d="M610 178 L699 105" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(699 105) rotate(-39.35945056784318)" fill="#436582"/>
+<rect x="700" y="66" width="240" height="78" rx="10" fill="#103456"/>
+<text x="820" y="98" font-size="20" font-weight="650" fill="#fff">Operations</text>
+<text x="820" y="125" font-size="17" font-weight="500" fill="#fff">Delayed parcels</text>
+<path d="M610 210 L699 211" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(699 211) rotate(0.6437457141753808)" fill="#436582"/>
+<rect x="700" y="172" width="240" height="78" rx="10" fill="#103456"/>
+<text x="820" y="204" font-size="20" font-weight="650" fill="#fff">Finance</text>
+<text x="820" y="231" font-size="17" font-weight="500" fill="#fff">Claim totals</text>
+<path d="M610 242 L699 317" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(699 317) rotate(40.12072621699327)" fill="#436582"/>
+<rect x="700" y="278" width="240" height="78" rx="10" fill="#103456"/>
+<text x="820" y="310" font-size="20" font-weight="650" fill="#fff">Data science</text>
+<text x="820" y="337" font-size="17" font-weight="500" fill="#fff">Risk features</text>
+</svg>

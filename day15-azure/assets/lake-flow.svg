@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 445" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>Batch and event ingestion share a governed lake</title>
+<rect x="0" y="0" width="960" height="445" rx="10" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">Batch and event ingestion share a governed lake</text>
+<rect x="20" y="64" width="214" height="78" rx="10" fill="#103456"/>
+<text x="127" y="96" font-size="20" font-weight="650" fill="#fff">Order exports</text>
+<text x="127" y="123" font-size="17" font-weight="500" fill="#fff">Files or changes</text>
+<path d="M234 103 L279 103" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(279 103) rotate(0)" fill="#436582"/>
+<rect x="280" y="64" width="224" height="78" rx="10" fill="#11579b"/>
+<text x="392" y="96" font-size="20" font-weight="650" fill="#fff">Batch ingestion</text>
+<text x="392" y="123" font-size="17" font-weight="500" fill="#fff">Copy and checkpoint</text>
+<path d="M504 103 L552 103" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(552 103) rotate(0)" fill="#436582"/>
+<rect x="20" y="174" width="214" height="78" rx="10" fill="#103456"/>
+<text x="127" y="206" font-size="20" font-weight="650" fill="#fff">Carrier events</text>
+<text x="127" y="233" font-size="17" font-weight="500" fill="#fff">Scan messages</text>
+<path d="M234 213 L279 213" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(279 213) rotate(0)" fill="#436582"/>
+<rect x="280" y="174" width="224" height="78" rx="10" fill="#11579b"/>
+<text x="392" y="206" font-size="20" font-weight="650" fill="#fff">Stream ingestion</text>
+<text x="392" y="233" font-size="17" font-weight="500" fill="#fff">Buffer and persist</text>
+<path d="M504 213 L552 213" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(552 213) rotate(0)" fill="#436582"/>
+<rect x="553" y="64" width="384" height="188" rx="10" fill="#08746b"/>
+<text x="745" y="102" font-size="23" font-weight="650" fill="#fff">Raw storage</text>
+<text x="745" y="140" font-size="19" font-weight="500" fill="#fff">Orders   •   Scans   •   Claims</text>
+<text x="745" y="178" font-size="18" font-weight="500" fill="#fff">Source IDs and checkpoints</text>
+<text x="745" y="213" font-size="18" font-weight="500" fill="#fff">Replayable input batches</text>
+<path d="M745 252 L745 283" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(745 283) rotate(90)" fill="#436582"/>
+<rect x="553" y="284" width="384" height="78" rx="10" fill="#11579b"/>
+<text x="745" y="316" font-size="20" font-weight="650" fill="#fff">Validate and join</text>
+<text x="745" y="343" font-size="17" font-weight="500" fill="#fff">Spark writes parcel outcomes</text>
+<path d="M553 323 L507 323" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(507 323) rotate(180)" fill="#436582"/>
+<rect x="278" y="284" width="228" height="78" rx="10" fill="#08746b"/>
+<text x="392" y="316" font-size="20" font-weight="650" fill="#fff">Serving tables</text>
+<text x="392" y="343" font-size="17" font-weight="500" fill="#fff">SQL and metrics</text>
+<path d="M278 323 L235 323" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(235 323) rotate(180)" fill="#436582"/>
+<rect x="20" y="284" width="214" height="78" rx="10" fill="#103456"/>
+<text x="127" y="316" font-size="20" font-weight="650" fill="#fff">Consumers</text>
+<text x="127" y="343" font-size="17" font-weight="500" fill="#fff">Reports and models</text>
+<rect x="20" y="380" width="917" height="49" rx="10" fill="#d7e8f7"/>
+<text x="478" y="412" font-size="18" font-weight="500" fill="#103456">Across every stage     •     Permissions     •     Catalog     •     Lineage     •     Quality checks</text>
+</svg>

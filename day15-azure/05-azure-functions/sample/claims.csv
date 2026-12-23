@@ -1,0 +1,8 @@
+claim_id,policy_id,claim_type,status,amount_cents
+C001,P101,Auto,Approved,125000
+C002,P102,Health,Approved,80000
+C003,P103,Auto,Rejected,30000
+C004,P104,Health,Pending,45000
+C005,P105,Auto,Approved,75000
+C006,P106,Health,Approved,20000
+C005,P105,Auto,Approved,75000

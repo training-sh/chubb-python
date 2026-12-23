@@ -1,0 +1,5 @@
+azure-functions>=1.21,<2
+azure-identity>=1.19,<2
+azure-storage-blob>=12.23,<13
+pandas==2.2.3
+pyarrow==23.0.1

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 424" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>How a scan becomes a business metric</title>
+<rect x="0" y="0" width="960" height="424" rx="10" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">How a scan becomes a business metric</text>
+<rect x="30" y="61" width="205" height="56" rx="10" fill="#08746b"/>
+<text x="132" y="96" font-size="20" font-weight="650" fill="#fff">5   Metric</text>
+<rect x="254" y="61" width="675" height="56" rx="10" fill="#fff"/>
+<text x="591" y="96" font-size="19" font-weight="500" fill="#103456">Share of delivered parcels that arrived on promise</text>
+<rect x="30" y="133" width="205" height="56" rx="10" fill="#08746b"/>
+<text x="132" y="168" font-size="20" font-weight="650" fill="#fff">4   Table</text>
+<rect x="254" y="133" width="675" height="56" rx="10" fill="#fff"/>
+<text x="591" y="168" font-size="19" font-weight="500" fill="#103456">One row per parcel with its promise and delivery result</text>
+<path d="M130 133 L130 117" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(130 117) rotate(-90)" fill="#436582"/>
+<rect x="30" y="205" width="205" height="56" rx="10" fill="#11579b"/>
+<text x="132" y="240" font-size="20" font-weight="650" fill="#fff">3   Dataset</text>
+<rect x="254" y="205" width="675" height="56" rx="10" fill="#fff"/>
+<text x="591" y="240" font-size="19" font-weight="500" fill="#103456">All carrier scans with a common schema and owner</text>
+<path d="M130 205 L130 189" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(130 189) rotate(-90)" fill="#436582"/>
+<rect x="30" y="277" width="205" height="56" rx="10" fill="#11579b"/>
+<text x="132" y="312" font-size="20" font-weight="650" fill="#fff">2   File</text>
+<rect x="254" y="277" width="675" height="56" rx="10" fill="#fff"/>
+<text x="591" y="312" font-size="19" font-weight="500" fill="#103456">A batch of related events in scans-17.jsonl</text>
+<path d="M130 277 L130 261" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(130 261) rotate(-90)" fill="#436582"/>
+<rect x="30" y="349" width="205" height="56" rx="10" fill="#103456"/>
+<text x="132" y="384" font-size="20" font-weight="650" fill="#fff">1   Record</text>
+<rect x="254" y="349" width="675" height="56" rx="10" fill="#fff"/>
+<text x="591" y="384" font-size="19" font-weight="500" fill="#103456">Event E31 says parcel P7 reached its destination</text>
+<path d="M130 349 L130 333" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(130 333) rotate(-90)" fill="#436582"/>
+</svg>

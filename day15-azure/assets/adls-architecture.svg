@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>From checkout to a regional sales report</title>
+<rect x="0" y="0" width="960" height="345" rx="9" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">From checkout to a regional sales report</text>
+<rect x="20" y="70" width="132" height="94" rx="9" fill="#103456"/>
+<text x="86" y="107" font-size="18" font-weight="650" fill="#fff">Orders</text>
+<text x="86" y="137" font-size="17" font-weight="500" fill="#fff">Source</text>
+<text x="164" y="125" font-size="24" font-weight="500" fill="#103456">→</text>
+<rect x="177" y="70" width="132" height="94" rx="9" fill="#11579b"/>
+<text x="243" y="107" font-size="18" font-weight="650" fill="#fff">Ingestion</text>
+<text x="243" y="137" font-size="17" font-weight="500" fill="#fff">Copy</text>
+<text x="321" y="125" font-size="24" font-weight="500" fill="#103456">→</text>
+<rect x="334" y="70" width="132" height="94" rx="9" fill="#08746b"/>
+<text x="400" y="107" font-size="18" font-weight="650" fill="#fff">Raw files</text>
+<text x="400" y="137" font-size="17" font-weight="500" fill="#fff">JSON</text>
+<text x="478" y="125" font-size="24" font-weight="500" fill="#103456">→</text>
+<rect x="491" y="70" width="132" height="94" rx="9" fill="#11579b"/>
+<text x="557" y="107" font-size="18" font-weight="650" fill="#fff">Spark</text>
+<text x="557" y="137" font-size="17" font-weight="500" fill="#fff">Validate</text>
+<text x="635" y="125" font-size="24" font-weight="500" fill="#103456">→</text>
+<rect x="648" y="70" width="132" height="94" rx="9" fill="#08746b"/>
+<text x="714" y="107" font-size="18" font-weight="650" fill="#fff">Curated data</text>
+<text x="714" y="137" font-size="17" font-weight="500" fill="#fff">Parquet</text>
+<text x="792" y="125" font-size="24" font-weight="500" fill="#103456">→</text>
+<rect x="805" y="70" width="132" height="94" rx="9" fill="#103456"/>
+<text x="871" y="107" font-size="18" font-weight="650" fill="#fff">SQL + BI</text>
+<text x="871" y="137" font-size="17" font-weight="500" fill="#fff">Report</text>
+<rect x="20" y="194" width="920" height="55" rx="9" fill="#caf1e6"/>
+<text x="480" y="229" font-size="21" font-weight="600" fill="#08746b">ADLS stores the raw and curated files independently of compute.</text>
+<rect x="20" y="264" width="920" height="58" rx="9" fill="#dbeaf8"/>
+<text x="480" y="300" font-size="20" font-weight="500" fill="#103456">Identity and permissions   •   Catalog and lineage   •   Retention and recovery</text>
+</svg>

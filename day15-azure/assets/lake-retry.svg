@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 337" font-family="Segoe UI,Arial,sans-serif" text-anchor="middle" role="img"><title>What happens when the carrier retries a message?</title>
+<rect x="0" y="0" width="960" height="337" rx="10" fill="#f0f6fc"/>
+<text x="480" y="38" font-size="25" font-weight="700" fill="#103456">What happens when the carrier retries a message?</text>
+<rect x="20" y="58" width="210" height="78" rx="10" fill="#11579b"/>
+<text x="125" y="90" font-size="20" font-weight="650" fill="#fff">E31   P7</text>
+<text x="125" y="117" font-size="17" font-weight="500" fill="#fff">Delivered</text>
+<path d="M230 97 L335 163" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(335 163) rotate(32.15229514128234)" fill="#436582"/>
+<rect x="20" y="147" width="210" height="78" rx="10" fill="#915022"/>
+<text x="125" y="179" font-size="20" font-weight="650" fill="#fff">E31   P7</text>
+<text x="125" y="206" font-size="17" font-weight="500" fill="#fff">Retry</text>
+<path d="M230 186 L335 186" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(335 186) rotate(0)" fill="#436582"/>
+<rect x="20" y="236" width="210" height="78" rx="10" fill="#11579b"/>
+<text x="125" y="268" font-size="20" font-weight="650" fill="#fff">E32   P8</text>
+<text x="125" y="295" font-size="17" font-weight="500" fill="#fff">Delivered</text>
+<path d="M230 275 L335 209" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(335 209) rotate(-32.15229514128234)" fill="#436582"/>
+<rect x="336" y="147" width="258" height="78" rx="10" fill="#103456"/>
+<text x="465" y="179" font-size="20" font-weight="650" fill="#fff">Deduplicate</text>
+<text x="465" y="206" font-size="17" font-weight="500" fill="#fff">Carrier + event ID</text>
+<path d="M594 171 L708 116" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(708 116) rotate(-25.755270760167097)" fill="#436582"/>
+<path d="M594 201 L708 256" stroke="#436582" stroke-width="3"/><path d="M-10 -6L0 0L-10 6Z" transform="translate(708 256) rotate(25.755270760167097)" fill="#436582"/>
+<rect x="709" y="77" width="228" height="78" rx="10" fill="#08746b"/>
+<text x="823" y="109" font-size="20" font-weight="650" fill="#fff">E31   P7</text>
+<text x="823" y="136" font-size="17" font-weight="500" fill="#fff">One delivery</text>
+<rect x="709" y="217" width="228" height="78" rx="10" fill="#08746b"/>
+<text x="823" y="249" font-size="20" font-weight="650" fill="#fff">E32   P8</text>
+<text x="823" y="276" font-size="17" font-weight="500" fill="#fff">One delivery</text>
+<text x="468" y="282" font-size="21" font-weight="650" fill="#103456">3 arrivals → 2 events</text>
+</svg>
