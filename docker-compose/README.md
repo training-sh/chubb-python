@@ -1,4 +1,4 @@
-# MySQL and MongoDB on Ubuntu
+﻿# Local data engineering with SeaweedFS, MySQL and MongoDB
 
 Run the Docker commands from the directory containing `compose.yaml` and `.env`. The default password for all accounts below is `team1234`. Enter it when prompted. Use these defaults only for local practice.
 
@@ -21,38 +21,31 @@ sudo systemctl disable mongod
 
 If your MongoDB package uses `mongodb.service`, substitute `mongodb` for `mongod` in the systemctl commands.
 
-## Get started
-
-```bash
-cd ~/training
-
-mkdir -p docker-compose
-
-cd docker-compose
-```
-
-the password, port configuration, it must be .env, must not be uploaded into github in your project
-
-```
-wget -O .env https://raw.githubusercontent.com/training-sh/chubb-python/main/docker-compose/dot.env
-```
-
-bring up mongo db and mysql from docker compose..
-
-```
-wget -O compose.yaml https://raw.githubusercontent.com/training-sh/chubb-python/main/docker-compose/compose.yaml
-```
-
 ## Start the containers
 
-now mysql and mongodb runs in terminal, you can use -d to run as background process once all python testing done.
+Start Docker Desktop in Linux container mode. On first use, copy `dot.env` to `.env` if missing. Keep any existing credentials. Run these commands from the directory containing this README.
 
 ```bash
-docker compose up 
+docker compose config --quiet
+docker compose up -d
 docker compose ps
 ```
 
+The default stack runs MySQL, MongoDB and SeaweedFS. No image build is required. The optional [Spark and Jupyter setup](SPARK.md) uses the spark profile in this same compose.yaml. Course data lives in `../chubb/dataset` and `../chubb/course-data`. Spark mounts the first folder at `/dataset`.
+
+Open http://localhost:23646 for SeaweedFS administration. The S3 endpoint is http://localhost:8333. Configure SEAWEED_USER, SEAWEED_PASSWORD and SEAWEED_BUCKET in `.env`.
+
 MySQL listens on `127.0.0.1:3306` and MongoDB on `127.0.0.1:27017`. On first startup, allow time for initialization.
+
+## Start all seven services for class
+
+```bash
+docker compose --profile spark build spark
+docker compose --profile spark up -d
+docker compose --profile spark ps
+```
+
+Check for two live workers at http://localhost:8080 and open [ClusterDemo](http://127.0.0.1:8888/notebooks/ClusterDemo.ipynb). Use NOTEBOOK_PASSWORD from .env. Stop the kernel before starting another Spark lab. To stop all seven services, run `docker compose --profile spark stop`.
 
 ## Open the MySQL client
 
@@ -121,7 +114,7 @@ docker compose restart                      # Restart services
 docker compose down                         # Remove containers and keep named volumes
 ```
 
-After `down`, use `docker compose up -d` to recreate the containers. Avoid `down -v` unless you intend to delete the database volumes.
+After `down`, use `docker compose up -d` to recreate the containers. Avoid `down -v` unless you intend to delete all database and SeaweedFS volumes.
 
 ## Configure the databases
 
